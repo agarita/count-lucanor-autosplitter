@@ -12,7 +12,7 @@ It was made for the Steam version, 1.6.10. Other versions haven't been tested.
 4. Double-click **Scriptable Auto Splitter** in the list, click **Browse**, and pick the `.asl` file.
 5. Check that **Start**, **Split** and **Reset** are ticked, click **OK**, and save your layout.
 
-If you already have your own splits, you can keep them. LiveSplit always moves to the next split on your list, so your splits must match the ones ticked in the script's settings, in the same order.
+If you already have your own splits, you can keep them. LiveSplit always moves to the next split on your list, so your splits must match the ones ticked in the script's settings, in the order you play them. If you open the castle rooms in another order, just reorder your splits. The script works with any order.
 
 ## What it does
 
@@ -26,8 +26,8 @@ If you already have your own splits, you can keep them. LiveSplit always moves t
 | Night Intro | You leave the castle entrance |
 | Spikes Room | You leave the room |
 | Magic Boxes Room | You leave the room |
-| Levers Room | You leave the room |
 | Maze Room | You leave the room |
+| Levers Room | You leave the room |
 | Fire Room | You leave the room |
 | Blind Room | You leave the room |
 | Cage Room | You leave the room |

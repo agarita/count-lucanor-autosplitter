@@ -18,8 +18,8 @@ startup
     settings.Add("room:castle_begin", true, "Night Intro (leave the castle entrance)");
     settings.Add("room:castle_spikes", true, "Spikes Room (leave)");
     settings.Add("room:castle_boxes", true, "Magic Boxes Room (leave)");
-    settings.Add("room:castle_levers", true, "Levers Room (leave)");
     settings.Add("room:castle_maze", true, "Maze Room (leave)");
+    settings.Add("room:castle_levers", true, "Levers Room (leave)");
     settings.Add("room:castle_fire", true, "Fire Room (leave)");
     settings.Add("room:castle_columns", true, "Blind Room (leave)");
     settings.Add("room:castle_jail_a", true, "Cage Room / Stairs Room (leave)");
@@ -115,6 +115,10 @@ update
         // New Game: the intro video comes first, then the scene in the house.
         else if (line.Contains(" - loading level Starter_map"))
         {
+            // LiveSplit doesn't check the reset block after a finished run, so this resets the timer
+            // itself. The finished run is saved in LiveSplit's history like after a manual reset.
+            if (settings.ResetEnabled && timer.CurrentPhase == TimerPhase.Ended)
+                new TimerModel { CurrentState = timer }.Reset();
             vars.ResetNow = true;
             vars.StartNow = false;
             vars.Stage = "intro";

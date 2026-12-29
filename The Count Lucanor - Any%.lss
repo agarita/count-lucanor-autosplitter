@@ -52,7 +52,7 @@
       <SegmentHistory />
     </Segment>
     <Segment>
-      <Name>Levers Room</Name>
+      <Name>Maze Room</Name>
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best" />
@@ -61,7 +61,7 @@
       <SegmentHistory />
     </Segment>
     <Segment>
-      <Name>Maze Room</Name>
+      <Name>Levers Room</Name>
       <Icon />
       <SplitTimes>
         <SplitTime name="Personal Best" />
